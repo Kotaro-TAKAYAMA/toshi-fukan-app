@@ -1,0 +1,19 @@
+{
+  "fetchedAt": "2026-11-25T11:51:37.243Z",
+  "source": {},
+  "osmTimestamp": "2026-11-25T11:39:08Z",
+  "bbox": {
+    "south": 38.24919675988005,
+    "west": 140.86205905125908,
+    "north": 38.27030865576917,
+    "east": 140.88884888438085
+  },
+  "bufferM": 150,
+  "mapShift": 0,
+  "shiftM": 0,
+  "mapScale": 1.5,
+  "transformM": 0,
+  "mapRotation": -10,
+  "featureCount": 10550,
+  "attribution": "© OpenStreetMap contributors (ODbL)"
+}

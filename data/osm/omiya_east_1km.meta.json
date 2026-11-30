@@ -1,0 +1,18 @@
+{
+  "fetchedAt": "2026-11-25T09:37:42.057Z",
+  "source": "https://overpass-api.de/api/interpreter",
+  "osmTimestamp": "2026-11-25T09:36:08Z",
+  "bbox": {
+    "south": 35.893802677938474,
+    "west": 139.61326929113866,
+    "north": 35.91895096377086,
+    "east": 139.64426070886134
+  },
+  "bufferM": 150,
+  "mapShift": 0,
+  "shiftM": 0,
+  "mapScale": 1.5,
+  "transformM": 659.6,
+  "featureCount": 19671,
+  "attribution": "© OpenStreetMap contributors (ODbL)"
+}
